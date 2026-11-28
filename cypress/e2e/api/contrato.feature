@@ -1,5 +1,5 @@
 # language: pt
-@api @regressivo @smoke
+@api @regressivo
 Funcionalidade: Contrato do chamado
   O combinado entre o servidor e quem usa ele: quais campos, com que nome, de que tipo.
 
