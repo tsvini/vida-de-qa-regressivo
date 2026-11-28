@@ -1,5 +1,5 @@
 name: Smoke
-# EP32: no pedido de revisão roda só o que é rápido e crítico (tag @smoke)
+# EP32: no pedido de revisão roda só o caminho feliz (tag @smoke)
 on:
   pull_request:
   workflow_dispatch:
