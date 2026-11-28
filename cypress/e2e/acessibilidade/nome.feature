@@ -1,5 +1,5 @@
 # language: pt
-@acessibilidade @regressivo @smoke
+@acessibilidade @regressivo
 Funcionalidade: Criar chamado pelo nome que o leitor de tela fala
   Se o teste acha o campo pelo nome, o leitor de tela também acha.
 
