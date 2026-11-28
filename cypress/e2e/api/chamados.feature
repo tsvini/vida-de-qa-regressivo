@@ -21,7 +21,6 @@ Funcionalidade: Servidor de chamados
     Então a prioridade guardada é "alta"
 
   # o pedido que o sistema do caixa fez no sábado (regra do Rafael: urgente vira alta)
-  @smoke
   Cenário: Prioridade "urgente" é guardada como alta
     Quando eu crio pelo servidor um chamado da "Panificadora Sol" com prioridade "urgente"
     Então o servidor responde 201
