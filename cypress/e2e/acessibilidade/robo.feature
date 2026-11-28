@@ -1,5 +1,5 @@
 # language: pt
-@acessibilidade @regressivo @smoke
+@acessibilidade @regressivo
 Funcionalidade: O robô da acessibilidade
   Ligado tela por tela, só pros problemas graves e críticos. O que fica limpo não piora mais.
 

@@ -1,5 +1,5 @@
 # language: pt
-@api @regressivo @smoke
+@api @regressivo
 Funcionalidade: Rascunho é de quem escreveu, também no servidor (BUG-07)
   A tela já esconde o rascunho desde o módulo 4. Aqui a porta de trás.
 
