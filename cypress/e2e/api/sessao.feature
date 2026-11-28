@@ -1,5 +1,5 @@
 # language: pt
-@api @regressivo @smoke
+@api @regressivo
 Funcionalidade: Sessão (o incidente de sexta)
   Vermelho com o bug, verde com o conserto: aí dá pra confiar no teste.
 
