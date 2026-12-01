@@ -29,7 +29,7 @@ Then('o cliente é {string}', (cliente) => {
   cy.get('@resposta').then((r) => expect(r.body.cliente, 'campo cliente').to.eq(cliente));
 });
 
-// pôust: o corpo vai junto com o pedido
+// POST: o corpo vai junto com o pedido
 When('eu crio pelo servidor um chamado da {string} com prioridade {string}', (cliente, prioridade) => {
   cy.request('POST', api('/chamados'), { titulo: 'Forno parou de esquentar', cliente, prioridade }).as('resposta');
   // guarda o número novo pra buscar de volta
