@@ -78,7 +78,7 @@ Cada episódio tem uma branch com o código pronto do fim dele. Travou? Compara 
 | EP59 · Um limite de tempo pra cada tela | `ep59-gabarito` | orçamento de tempo por tela |
 | EP63 · O teste que a IA escreveu | `ep63-gabarito` | o teste do chamado em dobro, revisado |
 
-Os exercícios do EP27 e do EP28 ficam em `exercicios/` (fora da pasta de testes, pra não rodarem sozinhos).
+Os exercícios do EP27, do EP28 e do EP34 ficam em `exercicios/`, aqui na `main` (fora da pasta de testes, pra não rodarem sozinhos).
 
 ### Como pegar um arquivo do gabarito
 
